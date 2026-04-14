@@ -1,0 +1,19 @@
+{
+  "ts": 1776165973,
+  "run_id": "1776165973",
+  "branch": "",
+  "head": "",
+  "dirty_files": [],
+  "gates_passed": 11,
+  "gates_total": 12,
+  "gates_all_pass": false,
+  "next_focus": [
+    "P2"
+  ],
+  "rubric_version": "v1.0-2026-03-31",
+  "context_hint": {
+    "last_commit": "",
+    "next_action": "investigate P2 — `harness_audit.py --json`으로 상세 확인",
+    "index": ".harness/index.md"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "created_at": "2026-04-14",
+  "repo": "jogiyo",
+  "approach_families": [
+    {
+      "name": "harness-improver",
+      "pattern_key": "harness-gate",
+      "agent_file": ".claude/agents/harness-improver.md",
+      "trigger": "gate fail P1 P2 P4",
+      "domain": "meta/docs"
+    },
+    {
+      "name": "extension-onboarder",
+      "pattern_key": "extension-scaffold",
+      "agent_file": ".claude/agents/extension-onboarder.md",
+      "trigger": "new extension plugin onboarding",
+      "domain": "extensions"
+    },
+    {
+      "name": "channel-maintainer",
+      "pattern_key": "channel-sync",
+      "agent_file": ".claude/agents/channel-maintainer.md",
+      "trigger": "channel add modify sync",
+      "domain": "channels"
+    },
+    {
+      "name": "security-guardian",
+      "pattern_key": "security-review",
+      "agent_file": ".claude/agents/security-guardian.md",
+      "trigger": "GHSA secret advisory security",
+      "domain": "security"
+    },
+    {
+      "name": "release-coordinator",
+      "pattern_key": "release-versioning",
+      "agent_file": ".claude/agents/release-coordinator.md",
+      "trigger": "release version bump changelog publish",
+      "domain": "release"
+    }
+  ],
+  "existing_skills": [
+    "openclaw/.agents/skills/openclaw-pr-maintainer",
+    "openclaw/.agents/skills/openclaw-release-maintainer",
+    "openclaw/.agents/skills/openclaw-ghsa-maintainer",
+    "openclaw/.agents/skills/openclaw-qa-testing",
+    "openclaw/.agents/skills/openclaw-secret-scanning-maintainer",
+    "openclaw/.agents/skills/openclaw-test-heap-leaks",
+    "openclaw/.agents/skills/openclaw-parallels-smoke",
+    "openclaw/.agents/skills/parallels-discord-roundtrip",
+    "openclaw/.agents/skills/security-triage"
+  ],
+  "harness": {
+    "gates_at_discovery": 6,
+    "gates_total": 12,
+    "priority_targets": ["P1", "P2", "P4"],
+    "next_action": "harness improve"
+  }
+}

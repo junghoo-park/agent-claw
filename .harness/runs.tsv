@@ -1,0 +1,16 @@
+run_id	ts	branch	head	rubric_version	harness_version	mode	p1_pass	p2_pass	p3_pass	p4_pass	p5_pass	p6_pass	p7_pass	p8_pass	p9_pass	p10_pass	p11_pass	p12_pass	gates_passed	gates_total	accepted_actions	reverted_actions
+1776163714	1776163714	unknown	unknown	v1.0-2026-03-31	v1	stop	0	0	0	0	1	0	1	1	0	1	1	1	6	12	0	0
+1776163973	1776163973	unknown	unknown	v1.0-2026-03-31	v1	stop	0	0	0	0	1	0	1	1	0	1	1	1	6	12	0	0
+1776164109	1776164109	unknown	unknown	v1.0-2026-03-31	v1	stop	0	0	0	0	1	0	1	1	0	1	1	1	6	12	0	0
+1776164391	1776164391	unknown	unknown	v1.0-2026-03-31	v1	stop	0	0	0	0	1	0	1	1	0	1	1	1	6	12	0	0
+1776165017	1776165017	unknown	unknown	v1.0-2026-03-31	v1	stop	0	0	0	0	1	0	1	1	0	1	1	1	6	12	0	0
+1776165043	1776165043	unknown	unknown	v1.0-2026-03-31	v1	stop	0	0	0	0	1	0	1	1	0	1	1	1	6	12	0	0
+1776165313	1776165313	unknown	unknown	v1.0-2026-03-31	v1	stop	1	1	1	1	1	1	1	1	1	1	1	1	12	12	0	0
+1776165463	1776165463	unknown	unknown	v1.0-2026-03-31	v1	stop	1	1	1	1	1	1	1	1	1	1	1	1	12	12	0	0
+1776165534	1776165534	unknown	unknown	v1.0-2026-03-31	v1	stop	1	1	1	1	1	1	1	1	1	1	1	1	12	12	0	0
+1776165688	1776165688	unknown	unknown	v1.0-2026-03-31	v1	stop	1	1	1	1	1	1	1	1	1	1	1	1	12	12	0	0
+1776165786	1776165786	unknown	unknown	v1.0-2026-03-31	v1	stop	1	1	1	1	1	1	1	1	1	1	1	1	12	12	0	0
+1776165841	1776165841	unknown	unknown	v1.0-2026-03-31	v1	stop	1	1	1	1	1	1	1	1	1	1	1	1	12	12	0	0
+1776165893	1776165893	unknown	unknown	v1.0-2026-03-31	v1	stop	1	1	1	1	1	1	1	1	1	1	1	1	12	12	0	0
+1776165944	1776165944	unknown	unknown	v1.0-2026-03-31	v1	stop	1	0	1	1	1	1	1	1	1	1	1	1	11	12	0	0
+1776165973	1776165973	unknown	unknown	v1.0-2026-03-31	v1	stop	1	0	1	1	1	1	1	1	1	1	1	1	11	12	0	0
